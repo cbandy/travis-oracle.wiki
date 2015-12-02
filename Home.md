@@ -1,12 +1,12 @@
-The following instructions apply to not-yet-released [v2](https://github.com/cbandy/travis-oracle/milestones/v2.0.0).
-
-It is also possible to use this tool to download and install [Instant Client][], once you've accepted its license agreement.
-
-[Instant Client]: http://www.oracle.com/technetwork/database/features/instant-client/index.html
+It is also possible to use this tool to download and install [Instant Client][], once you've accepted its license agreement. Set one environment variable:
 
 ```yaml
 - ORACLE_COOKIE=ic_linuxx8664
 ```
+
+Then download and install the desired version:
+
+[Instant Client]: http://www.oracle.com/technetwork/database/features/instant-client/index.html
 
 ### Instant Client 12.1.0.2.0 Basic + SDK
 
