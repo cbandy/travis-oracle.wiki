@@ -1,0 +1,42 @@
+The following instructions apply to not-yet-released [v2](https://github.com/cbandy/travis-oracle/milestones/v2.0.0).
+
+It is also possible to use this tool to download and install [Instant Client][], once you've accepted its license agreement.
+
+[Instant Client]: http://www.oracle.com/technetwork/database/features/instant-client/index.html
+
+```yaml
+- ORACLE_COOKIE=ic_linuxx8664
+```
+
+### Instant Client 12.1.0.2.0 Basic + SDK
+
+```yaml
+- ORACLE_FILE='instantclient/121020/oracle-instantclient12.1-basic-12.1.0.2.0-1.x86_64.rpm' download.sh
+- ORACLE_FILE='instantclient/121020/oracle-instantclient12.1-devel-12.1.0.2.0-1.x86_64.rpm' download.sh
+- sudo apt-get -qq install libaio1 rpm
+- sudo rpm --install --nodeps oracle-instantclient12.1-*.rpm
+```
+
+Libraries and header files are in `/usr/lib/oracle/12.1/client64/lib/` and `/usr/include/oracle/12.1/client64/`, respectively.
+
+### Instant Client 11.2.0.4.0 Basic + SDK
+
+```yaml
+- ORACLE_FILE='instantclient/11204/oracle-instantclient11.2-basic-11.2.0.4.0-1.x86_64.rpm' download.sh
+- ORACLE_FILE='instantclient/11204/oracle-instantclient11.2-devel-11.2.0.4.0-1.x86_64.rpm' download.sh
+- sudo apt-get -qq install libaio1 rpm
+- sudo rpm --install --nodeps oracle-instantclient11.2-*.rpm
+```
+
+Libraries and header files are in `/usr/lib/oracle/11.2/client64/lib/` and `/usr/include/oracle/11.2/client64/`, respectively.
+
+### Instant Client 10.2.0.5 Basic + SDK
+
+```yaml
+- ORACLE_FILE='instantclient/10205/oracle-instantclient-basic-10.2.0.5-1.x86_64.rpm' download.sh
+- ORACLE_FILE='instantclient/10205/oracle-instantclient-devel-10.2.0.5-1.x86_64.rpm' download.sh
+- sudo apt-get -qq install rpm
+- sudo rpm --install --nodeps oracle-instantclient-*-10.2.*.rpm
+```
+
+Libraries and header files are in `/usr/lib/oracle/10.2.0.5/client64/lib/` and `/usr/include/oracle/10.2.0.5/client64/`, respectively.
