@@ -1,3 +1,23 @@
+## Caching (v2.1.0)
+
+Though it doesn't take long to download files from Oracle, any disruption in the network or maintenance at Oracle's site can cause a build to error. With some small changes, you can leverage [Travis CI's cache](https://docs.travis-ci.com/user/caching/) to download files only once:
+
+```yaml
+env:
+  global:
+    - ORACLE_DOWNLOAD_DIR=.cache/oracle
+```
+```yaml
+cache:
+  - directories:
+    - .cache/oracle
+```
+```yaml
+- .travis/oracle/download.sh --unless-exists
+```
+
+## Instant Client
+
 It is also possible to use this tool to download and install [Instant Client][], once you've accepted its license agreement. Set one environment variable:
 
 ```yaml
